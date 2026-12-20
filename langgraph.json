@@ -1,0 +1,7 @@
+{
+  "python_version": "3.12",
+  "dependencies": ["./src"],
+  "graphs": {
+    "chunk_agent": "./studio_graph.py:graph"
+  }
+}
