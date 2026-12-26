@@ -101,6 +101,7 @@ def web_search(query, max_results=None, provider=None):
 
 def _html_to_text(html):
     s = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", str(html or ""))
+    s = re.sub(r"(?s)<!--.*?-->", " ", s)
     s = re.sub(r"(?i)</?(p|div|br|tr|li|h[1-6]|table|section|article)[^>]*>", " ", s)
     s = re.sub(r"<[^>]+>", " ", s)
     s = htmlmod.unescape(s)
